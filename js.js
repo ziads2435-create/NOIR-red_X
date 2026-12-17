@@ -1,3 +1,16 @@
+let size=prompt("اكتب مقاسك بالارقام");
+
+if (size<=10||size===null||size===" ") {
+    alert("اكتب مقاسك بالارقام ويكون اكبر من 10 ي خول")
+    size=prompt("Enter your size")
+    if (size) {
+        alert(`${size} واحد ناكك`)
+    } else {
+        alert("غور يا اجرب")
+    }
+} else {
+    alert(`${size} واحد ناكك`);
+}
 /* ===== قايمة الموبايل ===== */
 const menuBtn = document.querySelector('.menu-btn');
 const menu = document.querySelector('nav ul');
